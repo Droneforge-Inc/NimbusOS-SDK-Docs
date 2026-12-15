@@ -1,12 +1,16 @@
 ---
-description: Arm NimbusOS and request takeoff through the current autonomy request API.
+description: Arm NimbusOS and request takeoff through the legacy autonomy request API.
 ---
 
 # Takeoff
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
+
 "Takeoff" in the Droneforge ecosystem means "take off and hover". This requires [arming.md](arming.md "mention") the drone first. Once armed, request takeoff through the autonomy API.
 
-The current SDK call is `client.publish_autonomy_request("takeoff")`.
+The legacy SDK call is `client.publish_autonomy_request("takeoff")`.
 
 ```python
 from __future__ import annotations

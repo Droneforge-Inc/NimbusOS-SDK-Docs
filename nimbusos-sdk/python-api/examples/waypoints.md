@@ -1,10 +1,14 @@
 ---
-description: Publish body-frame relative waypoints and waypoint speed with the current NimbusOS SDK.
+description: Publish body-frame relative waypoints and waypoint speed with the legacy NimbusOS SDK.
 ---
 
 # Waypoints
 
-The current SDK publishes relative waypoints through the autonomy request API. The helper method is `client.publish_relative_waypoint(...)`.
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
+
+The legacy SDK publishes relative waypoints through the autonomy request API. The helper method is `client.publish_relative_waypoint(...)`.
 
 Relative waypoint offsets are in the drone body frame:
 

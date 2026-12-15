@@ -4,6 +4,10 @@ description: Typed subscription examples for telemetry, selected state, camera f
 
 # Subscriptions
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
+
 The SDK supports typed subscriptions for common NimbusOS receive workflows.
 
 ## Telemetry

@@ -4,7 +4,11 @@ description: Practical NimbusOS Python SDK examples for arming, takeoff, waypoin
 
 # Examples
 
-These examples show the basic autonomous workflow with the current NimbusOS Python SDK.
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
+
+These examples show the basic autonomous workflow with the legacy NimbusOS Python SDK.
 
 First, arm the drone:
 

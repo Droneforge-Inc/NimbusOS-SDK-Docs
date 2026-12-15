@@ -4,6 +4,10 @@ description: Example of how to access the drone camera feed through NimbusOS SDK
 
 # Camera Access
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
+
 Import `CameraFrame` and `NimbusClient` from `nimbusos_sdk`:
 
 ```python

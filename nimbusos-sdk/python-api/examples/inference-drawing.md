@@ -4,6 +4,10 @@ description: Publish camera overlay drawing instructions for inference results.
 
 # Inference Drawing
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
+
 The SDK has a camera overlay API for drawing inference results in the NimbusOS desktop application without republishing modified camera images.
 
 Overlays are drawing instructions sent on the `camera_overlay` topic. Camera pixels stay on the `camera` topic.
@@ -20,7 +24,7 @@ In simple terms think the following:
 
 It's important to note that overlay coordinates must match the image size you pass as `frame_width` and `frame_height`. If inference runs on a resized image, either publish that resized width and height or scale the inference coordinates back to the original camera frame.
 
-The current SDK supports primitives such as `rect`, `rotated_rect`, `line`, `arrow`, `circle`, `ellipse`, `polyline`, `polygon`, `contour`, `text`, `label`, `keypoints`, `skeleton`, `trail`, `heatmap`, `mask`, `depth_map`, `gauge`, `panel`, `pose_axes`, `uncertainty_ellipse`, and `prediction_cone`.
+The legacy SDK supports primitives such as `rect`, `rotated_rect`, `line`, `arrow`, `circle`, `ellipse`, `polyline`, `polygon`, `contour`, `text`, `label`, `keypoints`, `skeleton`, `trail`, `heatmap`, `mask`, `depth_map`, `gauge`, `panel`, `pose_axes`, `uncertainty_ellipse`, and `prediction_cone`.
 
 The simplest way to send an inference overlay in the SDK is to call:
 

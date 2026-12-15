@@ -4,6 +4,10 @@ description: Current publish methods for arm state, autonomy requests, waypoint 
 
 # Publishing
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
+
 Publishing methods send supported NimbusOS command messages to the configured publish endpoint.
 
 {% hint style="warning" %}

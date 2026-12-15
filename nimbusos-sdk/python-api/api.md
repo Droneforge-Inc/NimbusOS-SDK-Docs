@@ -4,6 +4,10 @@ description: Stable public Python API exported by nimbusos_sdk, including Nimbus
 
 # API
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
+
 This page documents the stable Python API exposed by `nimbusos_sdk`.
 
 Import common public classes, type aliases, and helpers from `nimbusos_sdk`:

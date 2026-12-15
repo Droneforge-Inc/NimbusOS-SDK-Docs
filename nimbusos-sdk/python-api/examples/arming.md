@@ -4,6 +4,10 @@ description: Arm and disarm NimbusOS with the Python SDK or nimbusos-arm CLI.
 
 # Arming
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
+
 Arming the drone tells the flight controller that it is allowed to spin the motors.
 
 This is necessary before the drone can accept flight commands.

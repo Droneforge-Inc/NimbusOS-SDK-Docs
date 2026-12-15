@@ -4,6 +4,10 @@ description: Installed NimbusOS SDK command-line tools, topics, arguments, endpo
 
 # CLI
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
+
 The SDK installs command-line tools for smoke testing and manual operation.
 
 All publish commands accept `--pub-endpoint`. The default is `DF_ZMQ_PUB_ENDPOINT` if set, otherwise `tcp://127.0.0.1:7771`.

@@ -1,8 +1,12 @@
 ---
-description: Install nimbusos-sdk and verify the current Python imports and command-line tools.
+description: Install nimbusos-sdk and verify the legacy Python imports and command-line tools.
 ---
 
 # Setup
+
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
 
 This page shows how to install the SDK and configure its ZeroMQ endpoints.
 

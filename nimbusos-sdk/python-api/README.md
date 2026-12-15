@@ -4,6 +4,10 @@ description: Overview of the NimbusOS Python SDK subscriptions, publications, co
 
 # Python API
 
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
+
 ## Table of Contents
 
 * [Setup](setup.md)

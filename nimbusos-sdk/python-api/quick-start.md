@@ -1,8 +1,12 @@
 ---
-description: Short current examples for creating a NimbusClient, subscribing, publishing, camera access, and CLI smoke tests.
+description: Legacy examples for creating a NimbusClient, subscribing, publishing, camera access, and CLI smoke tests.
 ---
 
 # Quick Start
+
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../nimbus-apps/migration.md).
+{% endhint %}
 
 This page gives short examples for the most common SDK tasks.
 

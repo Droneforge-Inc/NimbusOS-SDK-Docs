@@ -1,8 +1,12 @@
 ---
-description: Request landing through the current NimbusOS autonomy request API.
+description: Request landing through the legacy NimbusOS autonomy request API.
 ---
 
 # Landing
+
+{% hint style="info" %}
+**Legacy SDK 0.1.9** · This page covers `nimbusos_sdk.NimbusClient`. For controller apps, see [Migrate to Nimbus Apps](../../../nimbus-apps/migration.md).
+{% endhint %}
 
 Landing is requested through the autonomy request API.
 
